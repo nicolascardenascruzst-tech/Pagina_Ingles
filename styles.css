@@ -1,101 +1,107 @@
 body {
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #395558, #287c97, #1d546b);
-    color: #fff;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 30px;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #395558, #287c97, #1d546b);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
 }
 
 h1 {
-    font-size: 2.5em;
-    margin-bottom: 40px;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    background: linear-gradient(90deg, #d6da18, #30d6e2);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #18cdda, #30d6e2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* 💬 Estilo del párrafo explicativo */
 p {
-    max-width: 850px;
-    text-align: center;
-    font-size: 1.05em;
-    line-height: 1.6;
-    color: #c7f5f5;
-    background: rgba(0, 0, 0, 0.25);
-    border: 1.5px solid #24d6cd;
-    border-radius: 10px;
-    padding: 15px 25px;
-    margin: 0 auto 40px auto;
-    box-shadow: 0 0 12px rgba(36, 214, 205, 0.3);
-    text-shadow: 0 0 6px rgba(36, 214, 205, 0.5);
-    animation: fadeGlow 1.5s ease-in-out;
+  max-width: 850px;
+  text-align: center;
+  font-size: 1.05em;
+  line-height: 1.6;
+  color: #c7f5f5;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1.5px solid #24d6cd;
+  border-radius: 10px;
+  padding: 15px 25px;
+  margin: 0 auto 40px auto;
+  box-shadow: 0 0 12px rgba(36, 214, 205, 0.3);
+  text-shadow: 0 0 6px rgba(36, 214, 205, 0.5);
+  animation: fadeGlow 1.5s ease-in-out;
 }
 
 /* ✨ Efecto de brillo suave */
 @keyframes fadeGlow {
-    0% { opacity: 0; text-shadow: 0 0 0px #24d6cd; }
-    100% { opacity: 1; text-shadow: 0 0 6px #24d6cd; }
+  0% {
+    opacity: 0;
+    text-shadow: 0 0 0px #24d6cd;
+  }
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 6px #24d6cd;
+  }
 }
 
 .table-container {
-    width: 90%;
-    max-width: 800px;
-    border-collapse: collapse;
+  width: 90%;
+  max-width: 800px;
+  border-collapse: collapse;
 }
 
 .row {
-    background: rgba(18, 163, 103, 0.05);
-    border: 2px solid rgb(80, 241, 201);
-    border-radius: 12px;
-    margin-bottom: 20px;
-    padding: 15px;
-    box-shadow: 0 0 15px rgba(13, 255, 0, 0.854);
+  background: rgba(18, 163, 103, 0.05);
+  border: 2px solid rgb(80, 241, 201);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  padding: 15px;
+  box-shadow: 0 0 15px rgba(13, 255, 0, 0.854);
 }
 
 .cell {
-    font-size: 1.6em;
-    font-weight: bold;
-    color: #45dffa;
-    text-shadow: 0 0 15px rgb(50, 228, 124);
-    margin-bottom: 15px;
-    text-align: center;
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #45dffa;
+  text-shadow: 0 0 15px rgb(50, 228, 124);
+  margin-bottom: 15px;
+  text-align: center;
 }
 
 .sub-row {
-    display: grid;
-    grid-template-columns: 50px 1fr;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 10px;
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
 }
 
 .letter {
-    font-size: 1.2em;
-    font-weight: bold;
-    color: #ffffff;
-    text-shadow: 0 0 10px rgba(17, 20, 189, 0.7);
-    text-align: center;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(17, 20, 189, 0.7);
+  text-align: center;
 }
 
 .input-box {
-    background: rgb(0, 0, 0);
-    border: 2px solid #24d6cd;
-    border-radius: 10px;
-    padding: 10px;
-    font-size: 1em;
-    color: #fff;
-    width: 100%;
-    box-sizing: border-box;
-    outline: none;
-    transition: 0.3s;
+  background: rgb(0, 0, 0);
+  border: 2px solid #24d6cd;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 1em;
+  color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.3s;
 }
 
 .input-box:focus {
-    border-color: #45daee;
-    box-shadow: 0 0 15px rgba(38, 218, 250, 0.7);
+  border-color: #45daee;
+  box-shadow: 0 0 15px rgba(38, 218, 250, 0.7);
 }
